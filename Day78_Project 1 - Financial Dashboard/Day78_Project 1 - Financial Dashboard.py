@@ -1,5 +1,5 @@
 """
-Day 78 - Portfolio Project 1: Financial Dashboard
+Day 78 - Project 1: Financial Dashboard
 Author: Bhanu Pratap Singh
 84-Day Python & Advanced Excel Mastery Roadmap
 
