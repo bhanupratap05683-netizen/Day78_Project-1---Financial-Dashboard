@@ -16,3 +16,6 @@ Python · pandas · openpyxl · matplotlib · requests
 ## 📦 Installation
 ```bash
 pip install pandas openpyxl matplotlib request
+```
+##Files
+
